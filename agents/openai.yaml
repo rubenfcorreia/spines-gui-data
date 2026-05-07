@@ -1,0 +1,7 @@
+interface:
+  display_name: "Spines GUI Data"
+  short_description: "Interpret SpinesGUI ROI conversion libraries"
+  default_prompt: "Use $spines-gui-data to locate a SpinesGUI conversion library for a resolved experiment and interpret ROI hierarchy, plane, and conversion-index mappings."
+
+policy:
+  allow_implicit_invocation: true
